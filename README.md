@@ -1,109 +1,83 @@
+ <div align="center">
 
-<div align="center">
+# 🎀 Halo, aku Mery Ismalia! 🌷
 
-# Hi, I'm Mery Ismalia 👋
+<img src="https://capsule-render.vercel.app/api?type=waving&color=FFB6C1&height=180&section=header&text=Mery%20Ismalia&fontSize=45&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38" width="100%" />
 
-### Informatics Engineering Student | Aspiring IT Professional
-
-<p>
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=0891B2&center=true&vCenter=true&width=600&lines=Interested+in+Software+Development;Learning+and+Building+Projects;Exploring+Web+and+Mobile+Development" alt="Typing SVG" />
-</p>
+🌸 Mahasiswi Teknik Informatika  
+🎀 Universitas Esa Unggul | Semester 5  
+💗 Tertarik dengan pengembangan web, aplikasi, dan teknologi
 
 </div>
 
 ---
 
-## 👩🏻‍💻 About Me
+## 🌷 Tentang Aku
 
-- 🎓 Informatics Engineering student at Esa Unggul University
-- 🌱 Currently learning and exploring software development
-- 💻 Interested in Web Development and Mobile Development
-- 🚀 Enjoy learning new technologies and building projects
-- 🤝 Open to internship opportunities and collaboration
+Hai! Aku Mery, mahasiswi Teknik Informatika yang sedang terus belajar dan mengembangkan kemampuan di bidang teknologi.
 
----
+Aku senang mempelajari hal baru, mencoba berbagai teknologi, dan membuat proyek sederhana untuk meningkatkan kemampuan pemrograman.
 
-## 🛠️ Tech Stack
+- 🎓 Mahasiswi Teknik Informatika semester 5
+- 💻 Sedang mengembangkan kemampuan pemrograman
+- 🌸 Tertarik pada pengembangan aplikasi web dan mobile
+- 🎀 Senang mencoba hal baru dan belajar melalui proyek
+- 💌 Terbuka untuk kesempatan magang dan kolaborasi
 
-### Programming Languages
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
-  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" />
-  <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" />
-</p>
+## 🎀 Kemampuan Teknologi
 
-### Web Development
-<p>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-  <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" />
-</p>
+**Bahasa Pemrograman**
 
-### Mobile Development
-<p>
-  <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" />
-</p>
+![Python](https://img.shields.io/badge/Python-FFC0CB?style=for-the-badge&logo=python&logoColor=8B4560)
+![Java](https://img.shields.io/badge/Java-FFB6C1?style=for-the-badge&logo=openjdk&logoColor=8B4560)
+![C++](https://img.shields.io/badge/C++-FFC0CB?style=for-the-badge&logo=cplusplus&logoColor=8B4560)
+![JavaScript](https://img.shields.io/badge/JavaScript-FFB6C1?style=for-the-badge&logo=javascript&logoColor=8B4560)
+![PHP](https://img.shields.io/badge/PHP-FFC0CB?style=for-the-badge&logo=php&logoColor=8B4560)
+![Dart](https://img.shields.io/badge/Dart-FFB6C1?style=for-the-badge&logo=dart&logoColor=8B4560)
 
-### Database & Tools
-<p>
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
-</p>
+**Pengembangan Web dan Aplikasi**
 
----
+![HTML5](https://img.shields.io/badge/HTML5-FFC0CB?style=for-the-badge&logo=html5&logoColor=8B4560)
+![CSS3](https://img.shields.io/badge/CSS3-FFB6C1?style=for-the-badge&logo=css3&logoColor=8B4560)
+![Laravel](https://img.shields.io/badge/Laravel-FFC0CB?style=for-the-badge&logo=laravel&logoColor=8B4560)
+![Flutter](https://img.shields.io/badge/Flutter-FFB6C1?style=for-the-badge&logo=flutter&logoColor=8B4560)
 
-## 📂 Featured Projects
+**Basis Data dan Alat Pengembangan**
 
-| Project | Description | Tech Stack |
+![MySQL](https://img.shields.io/badge/MySQL-FFC0CB?style=for-the-badge&logo=mysql&logoColor=8B4560)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-FFB6C1?style=for-the-badge&logo=postgresql&logoColor=8B4560)
+![Git](https://img.shields.io/badge/Git-FFC0CB?style=for-the-badge&logo=git&logoColor=8B4560)
+![GitHub](https://img.shields.io/badge/GitHub-FFB6C1?style=for-the-badge&logo=github&logoColor=8B4560)
+
+## 🧁 Proyek yang Pernah Dikerjakan
+
+| Nama Proyek | Deskripsi | Teknologi |
 |---|---|---|
-| 🍵 Matcha Recommendation Website | A web-based application to recommend matcha based on user preferences. | HTML, CSS, JavaScript |
-| 💼 TechHire | A skill-based IT recruitment platform designed to connect candidates with job opportunities. | Laravel, PHP, Web Technologies |
-| 📱 Matcha Recommendation App | A mobile application concept for matcha recommendations. | Flutter, Dart |
+| 🌸 Website Rekomendasi Matcha | Website rekomendasi matcha berdasarkan beberapa pilihan pengguna | HTML, CSS, JavaScript |
+| 🎀 TechHire | Proyek tim berupa platform rekrutmen berbasis kemampuan | Sesuaikan dengan teknologi yang benar-benar digunakan |
+| 💗 Aplikasi Rekomendasi Matcha | Rencana pengembangan aplikasi rekomendasi matcha berbasis mobile | Flutter, Dart |
 
----
-
-## 📊 GitHub Stats
+## 💗 Statistik GitHub
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=mryismalia&show_icons=true&theme=tokyonight&hide_border=true" />
+<img src="https://github-readme-stats.vercel.app/api?username=mryismalia&show_icons=true&title_color=DB7093&icon_color=FF69B4&text_color=8B4560&bg_color=FFF0F5&border_color=FFB6C1&hide_border=false" width="49%" />
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mryismalia&layout=compact&theme=tokyonight&hide_border=true" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mryismalia&layout=compact&title_color=DB7093&text_color=8B4560&bg_color=FFF0F5&border_color=FFB6C1" width="49%" />
+
+<img src="https://streak-stats.demolab.com?user=mryismalia&theme=rose&hide_border=false&border=FFB6C1&background=FFF0F5&ring=DB7093&fire=FF69B4&currStreakLabel=DB7093" width="70%" />
 
 </div>
 
----
-
-## 🔥 GitHub Streak
+## 💌 Temui Aku
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=mryismalia&theme=tokyonight&hide_border=true" />
+[![GitHub](https://img.shields.io/badge/GitHub-Mery%20Ismalia-FFB6C1?style=for-the-badge&logo=github&logoColor=8B4560)](https://github.com/mryismalia)
 
-</div>
+🌷 Terima kasih sudah berkunjung ke profilku!  
+🎀 Semoga harimu menyenangkan!
 
----
-
-## 📫 Connect With Me
-
-<div align="center">
-
-<a href="https://github.com/mryismalia">
-  <img src="https://img.shields.io/badge/GitHub-mryismalia-181717?style=for-the-badge&logo=github" />
-</a>
-
-</div>
-
----
-
-<div align="center">
-
-### 💡 Always learning, always building.
+<img src="https://capsule-render.vercel.app/api?type=waving&color=FFB6C1&height=100&section=footer" width="100%" />
 
 </div>
