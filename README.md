@@ -1,9 +1,11 @@
 
 <div align="center">
 
-# Hello, I'm Mery Ismalia 🌸
+# Hello, I'm Mery Ismalia 👋🏻
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=FFB6C1&height=160&section=header&text=Mahasiswa%20Teknik%20Informatika%20Universitas%20Esa%20Unggul&fontSize=30&fontColor=FFFFFF&animation=fadeIn&fontAlignY=45" width="100%" />
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=FFB6C1&height=160&section=header&text=Mahasiswa%20Teknik%20Informatika%20Universitas%20Esa%20Unggul&fontSize=30&fontColor=FFFFFF&animation=fadeIn&fontAlignY=45&stroke=DB7093&strokeWidth=1" width="100%" />
+
 
 [Email](mailto:mryismalia@gmail.com) • [GitHub](https://github.com/mryismalia)
 
