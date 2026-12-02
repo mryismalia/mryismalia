@@ -3,7 +3,7 @@
 
 # Hello, I'm Mery Ismalia 🌸
 
-### Mahasiswa Teknik Informatika di Universitas Esa Unggul
+<img src="https://capsule-render.vercel.app/api?type=waving&color=FFB6C1&height=180&section=header&text=Mahasiswa Teknik Informatika%20Universitas Esa Unggul&fontSize=45&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38" width="100%" />
 
 [Email](mailto:mryismalia@gmail.com) • [GitHub](https://github.com/mryismalia)
 
@@ -38,8 +38,22 @@
 
 ---
 
-<div align="center">
 
-🌷 *Thank you for visiting my GitHub profile!* 🌷
+---
+
+## 💌 Contact Me
+
+<div align="left">
+
+
+<a href="https://github.com/mryismalia">
+  <img src="https://img.shields.io/badge/GitHub-DB7093?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+<a href="https://www.instagram.com/mryismalia_">
+  <img src="https://img.shields.io/badge/Instagram-F8BBD0?style=for-the-badge&logo=instagram&logoColor=white" />
+</a>
 
 </div>
+
+---
+
